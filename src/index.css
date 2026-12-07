@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  font-family: Inter, 'Noto Sans Tamil', system-ui, sans-serif;
+}
+
+.wa-bg {
+  background-color: #efeae2;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.035) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+@keyframes flash-red {
+  0%,
+  100% {
+    background-color: rgb(254 226 226);
+  }
+  50% {
+    background-color: rgb(254 202 202);
+  }
+}
+
+.flash-red {
+  animation: flash-red 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flash-red {
+    animation: none;
+    background-color: rgb(254 202 202);
+  }
+}
